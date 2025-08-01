@@ -1,4 +1,4 @@
-import { PropertyProps } from "@/interfaces";
+import { PropertyProps, ReviewProps } from "@/interfaces";
 
 export const HERO_BACKGROUND_IMAGE = "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80";
 
@@ -25,6 +25,34 @@ const UNSPLASH_IMAGES = [
   "https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
 ];
 
+// Sample reviews data
+const SAMPLE_REVIEWS: ReviewProps[] = [
+  {
+    id: "1",
+    name: "Sarah Johnson",
+    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80",
+    rating: 5,
+    comment: "Absolutely stunning property! The views were breathtaking and the amenities exceeded our expectations. Would definitely stay here again.",
+    date: "2024-07-15"
+  },
+  {
+    id: "2",
+    name: "Michael Chen",
+    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80",
+    rating: 4,
+    comment: "Great location and beautiful property. The check-in process was smooth and the host was very responsive.",
+    date: "2024-07-10"
+  },
+  {
+    id: "3",
+    name: "Emma Rodriguez",
+    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80",
+    rating: 5,
+    comment: "Perfect for our family vacation. The kids loved the pool and we enjoyed the peaceful surroundings.",
+    date: "2024-06-28"
+  }
+];
+
 export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
   {
     name: "Villa Ocean Breeze",
@@ -42,7 +70,28 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       occupants: "4-6"
     },
     image: UNSPLASH_IMAGES[0],
-    discount: ""
+    discount: "",
+    description: "Experience the ultimate luxury at Villa Ocean Breeze, a stunning beachfront property offering breathtaking views of the Indian Ocean. This modern villa features contemporary design, world-class amenities, and direct beach access. Perfect for families or groups seeking an unforgettable tropical getaway.",
+    images: [
+      UNSPLASH_IMAGES[0],
+      UNSPLASH_IMAGES[1],
+      UNSPLASH_IMAGES[2],
+      UNSPLASH_IMAGES[3],
+      UNSPLASH_IMAGES[4]
+    ],
+    amenities: [
+      "Private Pool",
+      "Free WiFi",
+      "Air Conditioning",
+      "Beach Access",
+      "Free Parking",
+      "Kitchen",
+      "Washer & Dryer",
+      "Outdoor Dining",
+      "Garden View",
+      "Security System"
+    ],
+    reviews: SAMPLE_REVIEWS
   },
   {
     name: "Mountain Escape Chalet",
@@ -60,7 +109,25 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       occupants: "5-7"
     },
     image: UNSPLASH_IMAGES[1],
-    discount: "30"
+    discount: "30",
+    description: "Escape to the mountains in this cozy chalet offering stunning views and ski-in/ski-out access. Perfect for winter sports enthusiasts and summer hiking adventures.",
+    images: [
+      UNSPLASH_IMAGES[1],
+      UNSPLASH_IMAGES[5],
+      UNSPLASH_IMAGES[6],
+      UNSPLASH_IMAGES[7]
+    ],
+    amenities: [
+      "Fireplace",
+      "Mountain View",
+      "Ski Access",
+      "Free WiFi",
+      "Heating",
+      "Kitchen",
+      "Hot Tub",
+      "Free Parking"
+    ],
+    reviews: SAMPLE_REVIEWS
   },
   {
     name: "Cozy Desert Retreat",
@@ -78,7 +145,25 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       occupants: "2-3"
     },
     image: UNSPLASH_IMAGES[2],
-    discount: ""
+    discount: "",
+    description: "A peaceful desert retreat perfect for couples seeking tranquility and stunning desert landscapes. Modern amenities in a serene setting.",
+    images: [
+      UNSPLASH_IMAGES[2],
+      UNSPLASH_IMAGES[8],
+      UNSPLASH_IMAGES[9],
+      UNSPLASH_IMAGES[10]
+    ],
+    amenities: [
+      "Desert View",
+      "Pet Friendly",
+      "Air Conditioning",
+      "Free WiFi",
+      "Kitchen",
+      "Private Patio",
+      "Free Parking",
+      "Self Check-in"
+    ],
+    reviews: SAMPLE_REVIEWS
   },
   {
     name: "City Lights Penthouse",

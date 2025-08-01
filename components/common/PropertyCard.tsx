@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { PropertyProps } from '@/interfaces';
 
 interface PropertyCardProps {
@@ -10,7 +11,8 @@ const PropertyCard: React.FC<PropertyCardProps> = ({ property }) => {
   const { name, address, rating, category, price, offers, image, discount } = property;
 
   return (
-    <div className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 group">
+    <Link href={`/property/${encodeURIComponent(name)}`} className="block">
+      <div className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 group cursor-pointer">
       {/* Image Section */}
       <div className="relative h-48 md:h-56 overflow-hidden">
         <Image
@@ -102,7 +104,8 @@ const PropertyCard: React.FC<PropertyCardProps> = ({ property }) => {
           </div>
         </div>
       </div>
-    </div>
+      </div>
+    </Link>
   );
 };
 
